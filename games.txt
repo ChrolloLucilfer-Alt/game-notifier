@@ -1,0 +1,5 @@
+# One game title per line, spelled as on the store page. Lines starting with # are ignored.
+# Replace these examples with your own list.
+Hades II
+Alan Wake 2
+Baldur's Gate 3

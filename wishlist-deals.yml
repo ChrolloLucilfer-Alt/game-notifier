@@ -1,0 +1,35 @@
+# Place at .github/workflows/wishlist-deals.yml
+name: wishlist-deals
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # every 6h (UTC); off the hour to avoid GitHub's queue spikes
+  workflow_dispatch:          # manual "Run workflow" button
+
+permissions:
+  contents: write             # to commit state.json back
+
+concurrency: wishlist-deals
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check prices for games.txt
+        run: python3 wishlist_deals.py
+        env:
+          ITAD_API_KEY: ${{ secrets.ITAD_API_KEY }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          COUNTRY: ${{ vars.COUNTRY || 'IN' }}
+          SHOPS: ${{ vars.SHOPS || 'Steam,Epic Game Store' }}
+          MIN_CUT: ${{ vars.MIN_CUT || '1' }}
+
+      - name: Save state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || git commit -m "update deal state"
+          git push
