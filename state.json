@@ -1,22 +1,15 @@
 {
  "meta": {
-  "018d937f-6ee3-738a-b578-ddd7e9a0d24d": {
-   "image": "https://assets.isthereanydeal.com/018d937f-6ee3-738a-b578-ddd7e9a0d24d/banner300.jpg?t=1790364922",
-   "title": "Hades II",
-   "url": "https://isthereanydeal.com/game/hades-ii/"
-  },
-  "018d937f-7598-73d1-9435-6d3358dd5f98": {
-   "image": "https://assets.isthereanydeal.com/018d937f-7598-73d1-9435-6d3358dd5f98/banner300.jpg?t=1772813444",
-   "title": "Alan Wake 2",
-   "url": "https://isthereanydeal.com/game/alan-wake-2/"
+  "018dd0ec-ce78-7205-887b-cfc7b259ae00": {
+   "image": "https://assets.isthereanydeal.com/018dd0ec-ce78-7205-887b-cfc7b259ae00/banner300.jpg?t=1797522915",
+   "title": "Dying Light 2 Stay Human - Reloaded Edition",
+   "url": "https://isthereanydeal.com/game/dying-light-2-stay-human-reloaded-edition/"
   }
  },
  "notified": {
-  "018d937f-6ee3-738a-b578-ddd7e9a0d24d": {
-   "16": 91000
-  },
-  "018d937f-7598-73d1-9435-6d3358dd5f98": {
-   "16": 82440
+  "018dd0ec-ce78-7205-887b-cfc7b259ae00": {
+   "16": 29990,
+   "61": 29900
   }
  },
  "unmatched": []
