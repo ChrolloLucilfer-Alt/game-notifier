@@ -1,5 +1,10 @@
 {
  "meta": {
+  "018d937f-1709-706c-828b-0ff1f9e818ea": {
+   "image": "https://assets.isthereanydeal.com/018d937f-1709-706c-828b-0ff1f9e818ea/banner300.jpg?t=1790058919",
+   "title": "Vampire: The Masquerade\u00ae - Bloodlines\u2122 2",
+   "url": "https://isthereanydeal.com/game/vampire-the-masquerade-bloodlines-2/"
+  },
   "018d937f-1f23-73f4-b983-a2dacd7259d0": {
    "image": "https://assets.isthereanydeal.com/018d937f-1f23-73f4-b983-a2dacd7259d0/banner300.jpg?t=1788582918",
    "title": "Watch Dogs: Legion",
@@ -9,6 +14,11 @@
    "image": "https://assets.isthereanydeal.com/018d937f-4964-7357-a557-f04dac608915/banner300.jpg?t=1790876184",
    "title": "God of War",
    "url": "https://isthereanydeal.com/game/god-of-war/"
+  },
+  "018d937f-4ab2-72ae-acc0-5b2245549250": {
+   "image": "https://assets.isthereanydeal.com/018d937f-4ab2-72ae-acc0-5b2245549250/banner300.jpg?t=1789932325",
+   "title": "Carnal Instinct",
+   "url": "https://isthereanydeal.com/game/carnal-instinct/"
   },
   "018d937f-5599-70de-b7b0-96f7e67684ff": {
    "image": "https://assets.isthereanydeal.com/018d937f-5599-70de-b7b0-96f7e67684ff/banner300.jpg?t=1790881811",
@@ -30,6 +40,16 @@
    "title": "Dragon's Dogma 2",
    "url": "https://isthereanydeal.com/game/dragons-dogma-2/"
   },
+  "018d937f-71ef-706b-a535-f990a4feeb4f": {
+   "image": "https://assets.isthereanydeal.com/018d937f-71ef-706b-a535-f990a4feeb4f/banner300.jpg?t=1789594844",
+   "title": "Countless Army",
+   "url": "https://isthereanydeal.com/game/countless-army/"
+  },
+  "018d9584-24d6-7010-b82b-df1f0b154cc7": {
+   "image": "https://assets.isthereanydeal.com/018d9584-24d6-7010-b82b-df1f0b154cc7/banner300.jpg?t=1797422743",
+   "title": "Baldur's Gate 3",
+   "url": "https://isthereanydeal.com/game/baldurs-gate-3/"
+  },
   "018dd0ec-ce78-7205-887b-cfc7b259ae00": {
    "image": "https://assets.isthereanydeal.com/018dd0ec-ce78-7205-887b-cfc7b259ae00/banner300.jpg?t=1797522915",
    "title": "Dying Light 2 Stay Human - Reloaded Edition",
@@ -39,6 +59,11 @@
    "image": "https://assets.isthereanydeal.com/018f72b7-e912-70c5-8bc1-a493958bb3b6/banner300.jpg?t=1792781121",
    "title": "Assassin's Creed Shadows",
    "url": "https://isthereanydeal.com/game/assassins-creed-shadows/"
+  },
+  "0191716e-0f12-7015-8a6a-ed2950f0519b": {
+   "image": "https://assets.isthereanydeal.com/0191716e-0f12-7015-8a6a-ed2950f0519b/banner300.jpg?t=1790885415",
+   "title": "Mafia: The Old Country",
+   "url": "https://isthereanydeal.com/game/mafia-the-old-country/"
   },
   "01973dd3-e247-712c-aaee-acff181a3175": {
    "image": "https://assets.isthereanydeal.com/01973dd3-e247-712c-aaee-acff181a3175/banner300.jpg?t=1791462904",
@@ -52,11 +77,19 @@
   }
  },
  "notified": {
+  "018d937f-1709-706c-828b-0ff1f9e818ea": {
+   "61": 189400
+  },
   "018d937f-1f23-73f4-b983-a2dacd7259d0": {
-   "16": 44985
+   "16": 44985,
+   "61": 44900
   },
   "018d937f-4964-7357-a557-f04dac608915": {
-   "16": 131960
+   "16": 131960,
+   "61": 131900
+  },
+  "018d937f-4ab2-72ae-acc0-5b2245549250": {
+   "61": 84500
   },
   "018d937f-5599-70de-b7b0-96f7e67684ff": {
    "61": 249800
@@ -65,10 +98,17 @@
    "61": 233900
   },
   "018d937f-6bca-706d-9e69-8316170c379b": {
-   "16": 239940
+   "16": 239940,
+   "61": 239900
   },
   "018d937f-6ee2-70f6-940c-6212ac15c400": {
    "61": 187400
+  },
+  "018d937f-71ef-706b-a535-f990a4feeb4f": {
+   "61": 24000
+  },
+  "018d9584-24d6-7010-b82b-df1f0b154cc7": {
+   "61": 194900
   },
   "018dd0ec-ce78-7205-887b-cfc7b259ae00": {
    "16": 29990,
@@ -77,6 +117,9 @@
   "018f72b7-e912-70c5-8bc1-a493958bb3b6": {
    "16": 195960,
    "61": 195900
+  },
+  "0191716e-0f12-7015-8a6a-ed2950f0519b": {
+   "61": 173900
   },
   "01973dd3-e247-712c-aaee-acff181a3175": {
    "61": 250700
