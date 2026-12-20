@@ -1,7 +1,6 @@
 # One game title per line, spelled as on the store page. Lines starting with # are ignored.
 # Replace these examples with your own list.
-	
-Dying Light 2 Stay Human: Reloaded Edition
+
 Assassin's Creed
 Assassin's Creed Black Flag Resynced 
 Assassin's Creed Shadows 
