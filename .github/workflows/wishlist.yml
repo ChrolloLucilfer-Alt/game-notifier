@@ -3,7 +3,7 @@ name: wishlist-deals
 
 on:
   schedule:
-    - cron: "17 */6 * * *"   # every 6h (UTC); off the hour to avoid GitHub's queue spikes
+    - cron: "17 */12 * * *"   # every 6h (UTC); off the hour to avoid GitHub's queue spikes
   workflow_dispatch:          # manual "Run workflow" button
 
 permissions:
